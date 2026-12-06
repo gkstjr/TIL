@@ -1,4 +1,4 @@
-package jpabook.jpashop.algo;
+package practice;
 public class hubDnC01 {
     public static void main(String[] args) {
         String[] arr = {"answer : 1, score : 5",

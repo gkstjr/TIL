@@ -1,5 +1,16 @@
 # 코딩은 취미죠! <br> 꾸준히 하다보면 모두 다 나의 밑거름이 된다(remind).
 
+## 📂 폴더 구조
+| 폴더 | 내용 |
+|---|---|
+| [`algorithm/`](algorithm) | 알고리즘 문제 풀이 (백준, 프로그래머스, 코드플러스 등) |
+| [`java/`](java) | 자바 기초 문법, 자바의 신 |
+| [`spring/jpashop/`](spring/jpashop) | 스프링 부트 + JPA 실습 프로젝트 |
+| [`web/jsp/`](web/jsp) | JSP / 서블릿 웹 실습 |
+| [`ai/claude-code/`](ai/claude-code) | AI 도구(Claude Code) 활용 |
+
+---
+
 
 ## 혼자 알고리즘 공부🚀
 - #### 2023.08.02 ~ 2023.09.01 [**(plzrun's 님 블로그 문제 한달 끝내기)**](https://plzrun.tistory.com/entry/%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EB%AC%B8%EC%A0%9C%ED%92%80%EC%9D%B4PS-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)  ->  한달 끝낸 후 [**해당 블로그 순서대로 풀기**](https://dev-dain.tistory.com/155)

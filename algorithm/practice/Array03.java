@@ -1,4 +1,4 @@
-package main.java.jpabook.jpashop.algo;
+package practice;
 import java.util.*;
 public class Array03 {
     public static void main(String[] args) {

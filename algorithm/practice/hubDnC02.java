@@ -1,4 +1,4 @@
-package jpabook.jpashop.algo;
+package practice;
 public class hubDnC02 {
     public static void main(String[] args) {
         long[] arr = {1,2,3};
