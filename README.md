@@ -8,6 +8,7 @@
 | [`spring/jpashop/`](spring/jpashop) | 스프링 부트 + JPA 실습 프로젝트 |
 | [`web/jsp/`](web/jsp) | JSP / 서블릿 웹 실습 |
 | [`ai/claude-code/`](ai/claude-code) | AI 도구(Claude Code) 활용 |
+| [`aws/saa/`](aws/saa) | AWS SAA-C03 자격증 개념 정리 |
 
 ## 🧩 알고리즘
 - 2023.08 ~ plzrun's 님 블로그 순서대로 8주 주제별 풀이 (입출력 → DP → 그래프 → 이분탐색 → 분할정복 → 그리디 → 완전탐색)
@@ -21,6 +22,9 @@
 
 ## 🤖 AI (Claude Code)
 - 👉 [**ai/claude-code/**](ai/claude-code)
+
+## ☁️ AWS SAA
+- [ ] AWS Solutions Architect – Associate 취득 👉 [**aws/saa/**](aws/saa)
 
 ## 💼 커리어 정리
 - [ ] figma 형태 경력기술서 만들기
