@@ -25,8 +25,3 @@
 
 ## ☁️ AWS SAA
 - [ ] AWS Solutions Architect – Associate 취득 👉 [**aws/saa/**](aws/saa)
-
-## 💼 커리어 정리
-- [ ] figma 형태 경력기술서 만들기
-- [ ] 문제원인 -> 해결과정 -> 개선점 와 비슷한 형태의 트러블슈팅 과정 담기
-- [ ] 경력사항 마무리 후 다시 코테 유?
