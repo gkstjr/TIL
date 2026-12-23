@@ -1,4 +1,4 @@
-# 01. IAM & 계정 관리
+# 01. IAM & AWS CLI
 
 > IAM = Identity and Access Management. **글로벌 서비스**(리전 없음)
 
