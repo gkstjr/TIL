@@ -19,7 +19,7 @@
 - [ ] 03. EC2 - SAA 레벨 · Section 6
 - [ ] 04. EC2 인스턴스 스토리지 · Section 7
 - [ ] 05. 고가용성 & 확장성: ELB & ASG · Section 8
-- [ ] 06. RDS + Aurora + ElastiCache · Section 9
+- [ ] [06. RDS + Aurora + ElastiCache](06-rds-aurora-elasticache.md) · Section 9 · 🚧 RDS·Aurora까지
 - [ ] 07. Route 53 · Section 10
 - [ ] 08. 클래식 솔루션 아키텍처 · Section 11
 - [ ] 09. S3 입문 · Section 12
