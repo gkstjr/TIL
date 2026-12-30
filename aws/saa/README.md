@@ -16,7 +16,7 @@
 ## 개념 정리 (유데미 강의 섹션 순서)
 - [x] [01. IAM & AWS CLI](01-iam.md) · Section 4 · ✅ 기출 문제 풀이
 - [x] [02. EC2 기초](02-ec2-basics.md) · Section 5
-- [ ] 03. EC2 - SAA 레벨 · Section 6
+- [x] [03. EC2 - SAA 레벨](03-ec2-associate.md) · Section 6
 - [ ] 04. EC2 인스턴스 스토리지 · Section 7
 - [ ] 05. 고가용성 & 확장성: ELB & ASG · Section 8
 - [ ] [06. RDS + Aurora + ElastiCache](06-rds-aurora-elasticache.md) · Section 9 · 🚧 RDS·Aurora까지
